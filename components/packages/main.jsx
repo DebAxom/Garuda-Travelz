@@ -5,19 +5,19 @@ const data = [
         name: "Historical Heritage",
         img: '/ayuthya.jpg',
         desc: "Explore Ayutthya, Bangkok",
-        price: "$300"
+        price: "$500"
     },
     {
         name: "Honeymoon",
         img: '/phuket.jpg',
         desc: "Explore Phuket, Pattaya, Krabi",
-        price: "$300"
+        price: "$700"
     },
     {
         name: "Temple Tour",
         img: '/thai-ganesh.jpeg',
         desc: "Explore Bangkok, Chachoengsao",
-        price: "$300"
+        price: "$500"
     },
     {
         name: "Bangkok",
