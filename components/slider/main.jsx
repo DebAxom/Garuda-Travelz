@@ -27,6 +27,7 @@ export default function () {
                     scrub: 1,
                 },
             });
+            
         }, sliderRef);
 
         return () => ctx.revert();
