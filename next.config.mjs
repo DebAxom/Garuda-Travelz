@@ -1,8 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
   reactCompiler: true,
-  devIndicators: false
+  devIndicators: false,
+  allowedDevOrigins: ['192.168.40.101', 'localhost']
 };
 
 export default nextConfig;

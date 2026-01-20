@@ -9,7 +9,7 @@ export default forwardRef((_, ref) => {
                 Discover Thailand travel differently with our expert travel planners. <br />
                 We specialise in creating personalized Thailand travel packages that cater to your unique interests.
             </p>
-            <img src="/welcome.png" alt="Welcome" className="absolute bottom-0 right-0"></img>
+            <img src="/welcome.png" alt="Welcome" className="h-[50%] absolute bottom-0 right-0"></img>
         </div>
     );
 });

@@ -27,3 +27,22 @@ body::-webkit-scrollbar {
   text-align: left;
   text-justify: newspaper;
 }
+
+.slide-mobile {
+  @apply w-full relative flex flex-col flex-nowrap;
+  padding: 10px;
+  margin-top: 10px;
+  height: 300px;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #fbb41e;
+}
+
+.slide-mobile h1 {
+  @apply text-xl;
+  font-weight: 600;
+}
+
+.slide-mobile p {
+  @apply text-xl;
+}

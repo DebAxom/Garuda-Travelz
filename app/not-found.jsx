@@ -1,7 +1,7 @@
-export default function(){
+export default function NotFound(){
     return(
-        <>
-            <h1>404 Not Found !</h1>
-        </>
+        <div className="shrink-0 mt-20 grow">
+            <h1>Page Not Found !</h1>
+        </div>
     );
 }
